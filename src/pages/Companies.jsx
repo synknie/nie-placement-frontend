@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
-import "./Companies.css";
+import "./companies.css";
 
 export default function Companies() {
   const [companies, setCompanies] = useState([]);
